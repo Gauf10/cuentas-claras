@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "cuentas-claras"
+  },
+  "targets": {
+    "cuentas-claras": {
+      "hosting": {
+        "cuentas-claras": [
+          "claras.gaufgang.com"
+        ]
+      }
+    }
+  }
+}
