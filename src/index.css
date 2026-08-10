@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #FF8C6B;
+  --color-primary-hover: #E8543F;
+  --color-accent: #7C3F82;
+  --color-accent-dark: #2C2153;
+  --color-warm: #FFCF9C;
+}
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased transition-colors duration-200;
+  }
+  .dark body,
+  .dark {
+    @apply bg-gray-900 text-gray-100;
+  }
+}
+
+.recharts-pie-sector path {
+  transition: transform 0.2s ease, filter 0.2s ease;
+  transform-origin: center;
+}
+.recharts-pie-sector:hover path {
+  transform: scale(1.08);
+  filter: brightness(1.1);
+}
+.recharts-bar-rectangle path {
+  transition: opacity 0.2s ease;
+}
+.recharts-bar-rectangle:hover path {
+  opacity: 0.85;
+}
